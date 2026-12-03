@@ -1,6 +1,6 @@
 # Hi, I'm Floran 👋
 
-French vibe coder building Android apps and small tools with [Claude Code](https://claude.com/claude-code). I don't write code by hand: I design, test and ship, and the AI types.
+French vibe coder building Android apps and usefull tools.
 
 ## Android apps
 
